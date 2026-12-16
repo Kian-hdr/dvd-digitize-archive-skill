@@ -173,7 +173,7 @@ class PackageTests(unittest.TestCase):
     def test_prompt_matches_readme(self):
         prompt = (ROOT / 'SETUP_PROMPT.md').read_text().split('```text\n', 1)[1].split('\n```', 1)[0]
         self.assertIn('```text\n' + prompt + '\n```', (ROOT / 'README.md').read_text())
-        self.assertIn('https://github.com/Kian-hdr/dvd-digitize-archive', prompt)
+        self.assertIn('https://github.com/Kian-hdr/dvd-digitize-archive-skill', prompt)
 
     def test_markdown_links_resolve(self):
         for path in ROOT.rglob('*.md'):

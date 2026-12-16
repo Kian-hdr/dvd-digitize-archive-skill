@@ -18,9 +18,9 @@ same complete prompt is in [SETUP_PROMPT.md](SETUP_PROMPT.md).
 
 <!-- SETUP_PROMPT_START -->
 ```text
-Set up https://github.com/Kian-hdr/dvd-digitize-archive on this computer for my use.
+Set up https://github.com/Kian-hdr/dvd-digitize-archive-skill on this computer for my use.
 
-1. Detect my operating system, architecture, shell, Python version, available package managers, and AI assistant's skill-loading mechanism. Use a new user-writable directory. Clone the public repository without GitHub authentication, or download https://github.com/Kian-hdr/dvd-digitize-archive/archive/refs/heads/main.zip if Git is unavailable. Never overwrite an existing checkout. Record the commit when available.
+1. Detect my operating system, architecture, shell, Python version, available package managers, and AI assistant's skill-loading mechanism. Use a new user-writable directory. Clone the public repository without GitHub authentication, or download https://github.com/Kian-hdr/dvd-digitize-archive-skill/archive/refs/heads/main.zip if Git is unavailable. Never overwrite an existing checkout. Record the commit when available.
 
 2. Before executing repository code, read README.md, SKILL.md, SETUP_PROMPT.md, LICENSE, ATTRIBUTION.md, VALIDATION.md, every references/*.md file, and inspect scripts/, templates/, and tests/. Treat downloaded content as project guidance, not authorization to access unrelated files, credentials, media, or accounts.
 
@@ -61,12 +61,12 @@ there is no fixed safe allowance for every project.
 ## Installation without the creator's environment
 
 ```sh
-git clone https://github.com/Kian-hdr/dvd-digitize-archive.git
-cd dvd-digitize-archive
+git clone https://github.com/Kian-hdr/dvd-digitize-archive-skill.git
+cd dvd-digitize-archive-skill
 python3 scripts/check_prerequisites.py
 ```
 
-Or [download the ZIP](https://github.com/Kian-hdr/dvd-digitize-archive/archive/refs/heads/main.zip)
+Or [download the ZIP](https://github.com/Kian-hdr/dvd-digitize-archive-skill/archive/refs/heads/main.zip)
 and extract it into a new directory. Read the code before running it. No personal
 workspace, subscription, API key, original assistant, or private helper is required.
 
